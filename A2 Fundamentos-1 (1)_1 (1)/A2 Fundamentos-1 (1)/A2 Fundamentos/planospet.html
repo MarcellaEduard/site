@@ -1,58 +1,26 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Planos Mimos Pet</title>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d32"><title>Planos Pet | Mimo's Pet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="planos.css">
-  </head>
-
+</head>
 <body>
-  <table class="plan-table">
-    <thead>
-      <tr>
-        <th>
-          <div class="plan-header">
-            <i class="paw-icon green">🐾</i>
-            <h2>Plano Mensal</h2>
-            <p>O que voce recebe ? </p>
-          </div>
-        </th>
-        <th>
-          <div class="plan-header">
-            <i class="paw-icon purple">🐾</i>
-            <h2>Plano Trimestral</h2>
-            <p>O que voce recebe ? </p>
-            </div>
-            <th>
-              <div class="plan-header">
-                <i class="paw-icon orange">🐾</i>
-                <h2>Plano Semestral</h2>
-                <p>O que voce recebe ? </p>
-                </div>
-            </th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>
-          <p>2 roupinhas pet,Um brinde surpresa da Mimos Pet,Um pacote de petisco variado </p>
-        </td>
-        <td>
-          <p>4 roupinhas pet,Um brinde surpresa da Mimos Pet,Uma coleira </p>
-        </td>
-          <td>
-            <p>6 roupinhas pet,Um brinde surpresa da Mimos Pet,Uma coleira,Kit Petisco variado </p>
-          </td>
-        </tr>
-    </tbody>
-    </table>
-       
-      <div class="button-container">
-        <a href="indexmimos.html"><input class="back-button" value="Pagina Inicial"></a>
-
-        <a href="fale-conoscocerto.html"><input class="contact-button" value="Fale Conosco"></a>
+  <header class="plans-header"><a href="indexmimos.html" class="brand"><img src="mimoescrito.png" alt="Mimo's Pet"></a><nav><a href="indexmimos.html">Início</a><a class="current" href="planospet.html">Planos Pet</a><a href="fale-conoscocerto.html">Fale conosco</a></nav></header>
+  <main>
+    <section class="plans-hero"><span class="eyebrow">UM PLANO CHEIO DE CARINHO</span><h1>Mais cuidado, mais<br><em>momentos felizes.</em></h1><p>Escolha o tempo de mimo ideal para o seu melhor amigo. Cada plano foi pensado para deixar a rotina do seu pet ainda mais especial.</p><div class="paw-decoration">🐾</div></section>
+    <section class="plans-area">
+      <div class="plans-grid">
+        <article class="plan-card"><div class="plan-icon">🐾</div><span class="plan-period">PARA COMEÇAR</span><h2>Plano Mensal</h2><p class="plan-subtitle">Um carinho todo mês.</p><div class="plan-divider"></div><ul><li>2 roupinhas pet</li><li>1 brinde surpresa Mimo's Pet</li><li>1 pacote de petiscos variados</li></ul><a class="plan-button" href="fale-conoscocerto.html?plano=mensal">Tenho interesse <span>→</span></a></article>
+        <article class="plan-card featured"><div class="featured-label">MAIS MIMOS</div><div class="plan-icon">♡</div><span class="plan-period">PARA CURTIR MAIS</span><h2>Plano Trimestral</h2><p class="plan-subtitle">Três meses de novidades.</p><div class="plan-divider"></div><ul><li>4 roupinhas pet</li><li>1 brinde surpresa Mimo's Pet</li><li>1 coleira</li></ul><a class="plan-button" href="fale-conoscocerto.html?plano=trimestral">Tenho interesse <span>→</span></a></article>
+        <article class="plan-card"><div class="plan-icon">✿</div><span class="plan-period">PARA MIMAR SEM PARAR</span><h2>Plano Semestral</h2><p class="plan-subtitle">Uma temporada de alegria.</p><div class="plan-divider"></div><ul><li>6 roupinhas pet</li><li>1 brinde surpresa Mimo's Pet</li><li>1 coleira</li><li>Kit de petiscos variados</li></ul><a class="plan-button" href="fale-conoscocerto.html?plano=semestral">Tenho interesse <span>→</span></a></article>
       </div>
-    </body>
-</html>
+      <p class="plans-note">Os planos e benefícios são ilustrativos e fazem parte deste projeto fictício.</p>
+    </section>
+    <section class="plans-bottom"><h2>Ficou com alguma dúvida?</h2><p>A gente adora conversar sobre pets. Envie sua mensagem!</p><a href="fale-conoscocerto.html" class="button">Fale conosco <span>↗</span></a><a href="indexmimos.html" class="back-link">← Voltar para a página inicial</a></section>
+  </main>
+  <footer class="plans-footer">© <span id="year"></span> Mimo's Pet · Projeto acadêmico fictício ♡</footer>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
