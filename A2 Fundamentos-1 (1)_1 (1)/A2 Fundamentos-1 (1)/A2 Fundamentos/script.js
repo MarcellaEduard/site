@@ -1,60 +1,18 @@
-var nome = "Marcella Eduarda";
-var ano = "2024";
-var twitter = "@_mahedu";
-var facebook = "Marcella Eduarda";
-var instagram = "@_mahedu";
-var linkedin = "Marcella Eduarda";
-var sexo = "Feminino";
-var localizacao = "Polo Higienópolis";
-
-var conteudoRodape =
-  "<p><strong>" +
-  nome +
-  "</strong><br>" +
-  "Ano: " +
-  ano +
-  "<br>" +
-  "Twitter: " +
-  twitter +
-  "<br>" +
-  "Facebook: " +
-  facebook +
-  "<br>" +
-  "Instagram: " +
-  instagram +
-  "<br>" +
-  "LinkedIn: " +
-  linkedin +
-  "<br>" +
-  "Sexo: " +
-  sexo +
-  "<br>" +
-  "Localização: " +
-  localizacao +
-  "</p>";
-
-document.getElementById("informacoes-ficticias").innerHTML = conteudoRodape;
-
-function mostrarSaudacao() {
-  const nomeCompleto = "Seu Nome Completo";
-  const cidadeCurso = "SP/ADS-MACK";
-
-  const dataAtual = new Date();
-  const horaAtual = dataAtual.getHours();
-  const diaSemana = dataAtual.toLocaleDateString("pt-BR", { weekday: "long" });
-
-  let saudacao;
-  if (horaAtual < 12) {
-    saudacao = "Bom Dia!";
-  } else if (horaAtual < 18) {
-    saudacao = "Boa Tarde!";
-  } else {
-    saudacao = "Boa Noite!";
+document.addEventListener("DOMContentLoaded", () => {
+  const toggle = document.querySelector(".menu-toggle");
+  const nav = document.querySelector(".main-nav");
+  if (toggle && nav) {
+    toggle.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+    });
+    nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      nav.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Abrir menu");
+    }));
   }
-
-  alert(
-    `Sou a Marcella Eduarda dos Santos\n${cidadeCurso}\n${saudacao} Hoje é ${diaSemana}.`
-  );
-}
-
-document.addEventListener("DOMContentLoaded", mostrarSaudacao);
+  const year = document.getElementById("current-year");
+  if (year) year.textContent = new Date().getFullYear();
+});
