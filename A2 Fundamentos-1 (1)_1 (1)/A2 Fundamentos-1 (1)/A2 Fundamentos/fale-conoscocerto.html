@@ -1,61 +1,35 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width", initial-scale="1.0">
-    <title>fale-conosco</title>
-    <link rel="stylesheet" href="faleconosco.css"
-  </head>
-
-  <body>
-    <div class="container">
-      <a href="./indexmimos.html"><img src="mimos_pets_1.png" alt="logo"/></a>
-      <h1>Fale Conosco</h1>
-      <form action="concluido" method="post">
-        <div class="form-group">
-          <label for="nome">Nome:</label>
-          <input type="text" id="nome" name="nome" required>
-        </div>
-        <div class="form-group">
-          <label for="email">E-mail:</label>
-          <input type="email" id="email" name="email" required>
-        </div>
-        <div class="form-group">
-          <label for="mensagem">Fale um pouco mais sobre a sua duvida:</label>
-          <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
-        </div>
-        <div> 
-          <label> Escolha a qual categoria voce deseja suporte : </label>
-          <label>
-          <input type="radio" name="devweb" value="front-end"/>Roupinhas 
-          </label> 
-          <label>
-          <input type="radio" name="devweb" value="back-end"/>Brinquedos
-          </label>
-          <label>
-          <input type="radio" name="devweb" value="full-stack"/>Coleiras
-          </label>
-        </div>
-        <div>
-          <label>Animal</label>
-          <select id="Animal">
-            <option> Gatos</option>
-            <option> Cachorros</option>
-            <option> Outros</option>
-          </select>
-        </div>
-        <div>
-          <br>
-          <label> Numero do seu pedido: </label>
-          <textarea rows="1" style="26cm" id="experiência" name="experiência"></textarea>
-        </div>
-            <div class="back-button">
-              <a href="./indexmimos.html" class="back-button">Pagina Inicial</a>
-              <button class="back-button">concluído</button>
-            </div>
-            </form>
-          </div>
-          </body>
-          </html>
-        
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d32"><title>Fale conosco | Mimo's Pet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="faleconosco.css">
+</head>
+<body>
+  <header class="contact-header"><a href="indexmimos.html"><img src="mimoescrito.png" alt="Mimo's Pet"></a><a class="back-home" href="indexmimos.html">← Voltar ao início</a></header>
+  <main class="contact-layout">
+    <aside class="contact-aside"><span class="eyebrow">ESTAMOS POR AQUI ♡</span><h1>Vamos conversar<br><em>sobre seu pet?</em></h1><p>Tem alguma dúvida, sugestão ou quer saber mais sobre nossos produtos e planos? Envie uma mensagem. Vamos adorar falar com você!</p><div class="contact-paw">🐾</div><div class="aside-note"><strong>Mimo's Pet</strong><span>Carinho em cada detalhe.</span></div></aside>
+    <section class="contact-card"><div class="card-heading"><h2>Fale conosco</h2><p>Preencha os campos abaixo para deixar sua mensagem.</p></div>
+      <form id="contact-form">
+        <div class="form-row"><div class="form-group"><label for="nome">Seu nome</label><input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" autocomplete="name" required></div><div class="form-group"><label for="email">E-mail</label><input type="email" id="email" name="email" placeholder="voce@email.com" autocomplete="email" required></div></div>
+        <div class="form-group"><label for="categoria">Assunto</label><select id="categoria" name="categoria" required><option value="">Selecione um assunto</option><option>Roupinhas</option><option>Brinquedos</option><option>Coleiras e acessórios</option><option>Planos Pet</option><option>Outro assunto</option></select></div>
+        <div class="form-group"><label for="animal">Seu pet é...</label><select id="animal" name="animal"><option value="">Selecione uma opção</option><option>Cachorro</option><option>Gato</option><option>Outro</option></select></div>
+        <div class="form-group"><label for="pedido">Número do pedido <span>(opcional)</span></label><input type="text" id="pedido" name="pedido" placeholder="Ex.: 12345"></div>
+        <div class="form-group"><label for="mensagem">Sua mensagem</label><textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte um pouquinho como podemos ajudar..." required></textarea></div>
+        <button type="submit" class="submit-button">Enviar mensagem <span>↗</span></button>
+        <p class="form-disclaimer">Este é um formulário demonstrativo. Nenhum dado será enviado ou armazenado.</p>
+        <p class="success-message" id="success-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="contact-footer">© <span id="year"></span> Mimo's Pet · Projeto acadêmico fictício ♡</footer>
+  <script>
+    document.getElementById("year").textContent=new Date().getFullYear();
+    const params=new URLSearchParams(location.search);
+    const plano=params.get("plano");
+    if(plano){document.getElementById("categoria").value="Planos Pet";document.getElementById("mensagem").value="Olá! Tenho interesse em saber mais sobre o Plano "+plano.charAt(0).toUpperCase()+plano.slice(1)+".";}
+    document.getElementById("contact-form").addEventListener("submit",function(event){event.preventDefault();document.getElementById("success-message").textContent="Mensagem registrada na demonstração! Obrigado pelo carinho. ♡";this.reset();});
+  </script>
+</body></html>
