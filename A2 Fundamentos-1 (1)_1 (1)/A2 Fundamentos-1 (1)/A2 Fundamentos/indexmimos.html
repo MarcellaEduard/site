@@ -1,167 +1,96 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d32">
+  <meta name="description" content="Mimo's Pet: carinho, estilo e cuidado em cada detalhe para o seu melhor amigo.">
+  <title>Mimo's Pet | Carinho em cada detalhe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">Um carinho a mais para quem faz parte da família <span>♡</span></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="indexmimos.html" aria-label="Mimo's Pet - início"><img src="mimoescrito.png" alt="Mimo's Pet"></a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a class="active" href="indexmimos.html">Início</a>
+        <a href="#lancamentos">Novidades</a>
+        <a href="#mais-vendidos">Mais vendidos</a>
+        <a href="planospet.html">Planos Pet</a>
+        <a class="nav-cta" href="fale-conoscocerto.html">Fale conosco</a>
+      </nav>
+    </div>
+  </header>
 
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mimo´s Pet</title>
-    <link rel="stylesheet" type="text/css" href="style.css"
-  </head>
-
-  <body class="body">
-
-    <header class="header-bg">
-      <div class="header">
-        <a href="./indexmimos.html"><img src="mimoescrito.png" alt="logo"/></a>
-
-    <!--meu primeiro site --> 
-        
-          <nav aria-label="primaria">
-            <ul class="header-menu">
-              <li><a href="./indexmimos.html">Home</a></li>
-              <li><a href="fale-conoscocerto.html">Fale-conosco</a></li>
-              <li><a href="planospet.html"> Planos-pet</a></li>
-              <!--<li><a href="./modelos.html"> Modelos</a></li>-->
-              <!--<li><a href="./avaliaçoes.html"> Avaliaçoes</a></li>-->
-            </ul>
-          </nav>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> Para os melhores amigos</span>
+        <h1>Pequenos mimos.<br><em>Grandes momentos.</em></h1>
+        <p>Porque eles não são apenas pets. São família — e merecem todo carinho, conforto e estilo do mundo.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#lancamentos">Conheça os produtos <span>↗</span></a>
+          <a class="text-link" href="planospet.html">Descubra nossos planos <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon">♡</span><span>Feito para celebrar o amor<br>que não precisa de palavras.</span></div>
       </div>
-      </header>
+      <div class="hero-visual">
+        <div class="hero-image-wrap"><img src="cachorrosjuntos.png" alt="Cães juntinhos, prontos para receber muito carinho"></div>
+        <div class="floating-card"><span class="floating-heart">♥</span><div><strong>Amor de verdade</strong><small>em cada detalhe</small></div></div>
+        <span class="hero-sparkle sparkle-one">✳</span><span class="hero-sparkle sparkle-two">✦</span>
+      </div>
+    </section>
 
-      <main class="introducao-bg">
-        <div class="introducao">
-          <div class="introducao-conteudo">
-            <h1> Mimos para o seu Pet <span>.</span></h1>
-            <div class="planos-aparecendo">
-              <div class="text-block">
-            <p> Que tal conhecer planos para seu Pet?</p>
-          </div>
+    <section class="intro-section section-wrap" id="sobre">
+      <div class="section-kicker">UM POUQUINHO SOBRE NÓS</div>
+      <div class="intro-grid">
+        <h2>Mais que acessórios,<br><em>uma forma de amar.</em></h2>
+        <div class="intro-copy"><p>Carinho, conexão, cuidado, dedicação e diversão. Tudo isso faz parte da vida ao lado de um peludo. Cães e gatos são nossos amigos, companheiros e membros da família.</p><p>A <strong>Mimo's Pet</strong> nasceu para celebrar esse vínculo: reunimos produtos cheios de personalidade para deixar a rotina dos nossos melhores amigos ainda mais especial.</p></div>
+      </div>
+      <div class="values-row"><div><span>♡</span><strong>Carinho</strong><small>em cada escolha</small></div><div><span>✿</span><strong>Personalidade</strong><small>para cada pet</small></div><div><span>☀</span><strong>Bem-estar</strong><small>todos os dias</small></div></div>
+    </section>
+
+    <section class="products-section" id="lancamentos">
+      <div class="section-wrap">
+        <div class="section-heading"><div><div class="section-kicker">ACABOU DE CHEGAR</div><h2>Novidades que <em>encantam</em></h2></div><span class="heading-aside">Um mimo novo para<br>uma rotina mais feliz.</span></div>
+        <div class="product-grid">
+          <article class="product-card"><div class="product-image"><span class="product-tag">Novidade</span><img src="roupinha01tamanhocerto.png" alt="Roupinha pet estilo Baby Yodog"></div><div class="product-info"><h3>Moletom Pet Baby Yodog</h3><p class="product-description">Conforto e fofura para os dias fresquinhos.</p><strong class="price">R$ 89,90</strong></div></article>
+          <article class="product-card"><div class="product-image"><span class="product-tag">Queridinho</span><img src="roupinha3.jpeg" alt="Roupinha pet quentinha"></div><div class="product-info"><h3>Uma fofura quentinha</h3><p class="product-description">Aquele abraço quentinho em forma de roupa.</p><strong class="price">R$ 79,90</strong></div></article>
+          <article class="product-card"><div class="product-image"><span class="product-tag">Divertido</span><img src="roupinha02.png" alt="Fantasia pet de tubarão"></div><div class="product-info"><h3>Fantasia Tubarão</h3><p class="product-description">Uma espécie rara de fofura por aí.</p><strong class="price">R$ 89,90</strong></div></article>
+          <article class="product-card"><div class="product-image"><span class="product-tag">Estiloso</span><img src="roupinha4.jpeg" alt="Roupinha pet de vaquinha"></div><div class="product-info"><h3>Moletom Pet Vaquinha</h3><p class="product-description">Um look cheio de charme e personalidade.</p><strong class="price">R$ 79,90</strong></div></article>
         </div>
-            <a href="planospet.html">Planos Pet</a><br>
-          </div>
-          <div class="logo_aparecendo">
-          <img alt="cachorrosjuntos" src="logomimosgrande.png"/>
-        </div>
-        </div>
-      </main>
+      </div>
+    </section>
 
-      <h2 style="text-align: center;">Quem somos ? </h2>
-      <p> Carinho, conexão, cuidado, dedicação, diversão, família. Tudo isso está relacionado com a presença de um peludo em casa.
-        Nossos cachorrinhos e gatinhos são muito mais do que apenas animais de estimação, eles são nossos amigos, companheiros e fazem parte da nossa família. 
-        Quando você quer presentear alguém que você ama, você quer algo de qualidade, que combine com a personalidade e o estilo de vida de quem você vai mimar. É por isso que a Mimos´s Pet existe!
-      </p>
+    <section class="video-section section-wrap">
+      <div class="video-copy"><div class="section-kicker">MOMENTOS MIMO'S</div><h2>É impossível não<br><em>se apaixonar.</em></h2><p>Um pouquinho do universo de carinho e diversão que inspira a Mimo's Pet.</p></div>
+      <div class="video-frame"><video src="WhatsAppVideo2024-08-23at11.21.54.mp4" controls preload="metadata" aria-label="Vídeo de produtos e momentos pet"></video><span class="video-caption">Porque cada pet tem seu jeitinho especial. ♡</span></div>
+    </section>
 
-      <article>
-        <h2>Lançamentos</h2>
-        <div class="lançamentos">
+    <section class="bestsellers-section" id="mais-vendidos"><div class="section-wrap">
+      <div class="section-heading"><div><div class="section-kicker">OS FAVORITOS DA CASA</div><h2>Mais <em>amados</em></h2></div><a class="text-link" href="fale-conoscocerto.html">Tem alguma dúvida? Fale com a gente →</a></div>
+      <div class="product-grid">
+        <article class="product-card"><div class="product-image"><img src="coleira1.jpeg" alt="Guia para cães das Meninas Superpoderosas"></div><div class="product-info"><h3>Guia Meninas Superpoderosas</h3><p class="product-description">Para passeios cheios de atitude.</p><strong class="price">R$ 119,90</strong></div></article>
+        <article class="product-card"><div class="product-image"><img src="coleira2.jpeg" alt="Guia para cães Harry Potter Grifinória"></div><div class="product-info"><h3>Guia Harry Potter Grifinória</h3><p class="product-description">Um toque mágico em cada passeio.</p><strong class="price">R$ 119,90</strong></div></article>
+        <article class="product-card"><div class="product-image"><img src="coleira3.jpeg" alt="Peitoral H Scooby-Doo"></div><div class="product-info"><h3>Peitoral H Scooby-Doo</h3><p class="product-description">Conforto para explorar o mundo.</p><strong class="price">R$ 79,90</strong></div></article>
+        <article class="product-card"><div class="product-image"><img src="coleira4.jpeg" alt="Guia para cães Superman"></div><div class="product-info"><h3>Guia Superman</h3><p class="product-description">Para pequenos heróis de quatro patas.</p><strong class="price">R$ 119,90</strong></div></article>
+      </div>
+    </div></section>
 
-          <div class="product-grid">
-            <div class="product-item">
-              <img src="roupinha01tamanhocerto.png">
-              <h3>Roupinha Pet Moletom para Cachorros Baby Yodog</h3>
-              <p class="price">R$ 89.90</p>
-            </div>
-            <div class="product-item">
-              <img src="roupinha3.jpeg">
-              <h3>Uma fofura quentinha</h3>
-              <p class="price">R$ 79.90</p>
-            </div>
-            <div class="product-item">
-              <img src="roupinha02.png">
-              <h3>Uma espécia rara de tubarão, que promete ataques de fofura</h3>
-              <p class="price">R$ 89.90</p>
-            </div>
-            <div class="product-item">
-              <img src="roupinha4.jpeg">
-              <h3>Roupinha Pet Moletom para Cachorros Vaquinha</h3>
-              <p class="price">R$ 79.90</p>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article>
-          <video src="WhatsAppVideo2024-08-23at11.21.54.mp4" controls width="100%"></video>
-      </article>
+    <section class="payment-strip"><div class="payment-inner"><div class="payment-icon">♡</div><div><h2>Comprar também pode ser simples.</h2><p>Pagamento em até 6 vezes no cartão de crédito ou via Pix. No Pix, após finalizar o pedido, o pagamento deve ser realizado em até 2 horas.</p></div><a class="button button-light" href="fale-conoscocerto.html">Fale com a gente</a></div></section>
+  </main>
 
-      <article>
-        <div class="mais vendidos">
-          <h2>Mais vendidos</h2>
-          <div class="product-grid">
-            <div class="product-item">
-              <img src="coleira1.jpeg" width="200px">
-              <h3>Guia para Cachorros Meninas Superpoderosas</h3>
-              <p class="price">R$119.90</p>
-            </div>
-            <div class="product-item">
-              <img src="coleira2.jpeg" width="200px">
-              <h3>Guia para Cachorros Harry Potter Grifinória</h3>
-              <p class="price">R$119.90</p>
-            </div>
-            <div class="product-item">
-              <img src="coleira3.jpeg" width="200px">
-              <h3>Peitoral H para Cachorros Scooby-Doo</h3>
-              <p class="price">R$79.90</p>
-            </div>
-            <div class="product-item">
-              <img src="coleira4.jpeg" width="200px">
-              <h3>Guia para Cachorros Superman</h3>
-              <p class="price">R$119.90</p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <h2 style="text-align: center;">Quais são as formas de pagamento?</h2>
-      <p>Na loja online da Mimo´s Pet, é possível parcelar suas compras em até 6 vezes no cartão de crédito ou por Pix nesse metodo após finalizar a compra, você tem um prazo de 2 horas para efetuar o pagamento, o pedido não pago dentro desse prazo, será cancelado.</p>
-      <p>É importante lembrar que o prazo de entrega da compra começa a contar após a aprovação do pedido e confirmação de pagamento pela administradora do cartão de crédito. </p>
-      Dessa forma, é fundamental que o pagamento seja feito dentro do prazo estipulado para evitar atrasos na entrega.
-      
-      <footer>
-        <div class="footer-logo">
-          <img src="mimos_pets_1.png" alt="Mimos Pet Logo">
-        </div>
-
-        <div class="footer-column">
-          <h3>Institucional</h3>
-          <ul>
-            <li><a href="#">Companhia</a></li>
-            <li><a href="#">Sobre Nós</a></li>
-            <li><a href="#">Produtos</a></li>
-          </ul>
-        </div>
-        
-        <div class="footer-column">
-          <h3>Suporte 24 Horas</h3>
-          <ul>
-            <li><a href="#">FAQ</a></li>
-            <li><a href="#">Customer Support</a></li>
-            <li><a href="#">Lojas Proximas a mim</a></li>
-          </ul>
-        </div>
-
-
-        <div class="footer-contact">
-          <h3>CONTATO</h3>
-          <ul>
-            <li><i class="fas fa-phone></i>(89) 97777-7777"</li>
-            <li><i class="fas fa-whatsapp></i>(89) 97777-7777"</li>
-            <li><i class="fas fa-envelope></i>contato@mimospet.com"</li>
-            <img src="Instagram_icon-removebgpreviewmenor.png" alt="Instagram">
-        <img src="Facebook_logo__square_-removebg-preview.png" alt="Facebook">
-        <img src="wpp-removebg-preview.png" alt="WhatsApp"/>
-        <p>Beijos e lambeijos,</p>
-          </ul>
-        </div>
-
-        <div id="informacoes-ficticias"></div>
-      </footer>
-
-      <script src="script.js"></script>
-
+  <footer class="site-footer"><div class="footer-main">
+    <div class="footer-brand"><img src="mimos_pets_1.png" alt="Mimo's Pet"><p>Carinho, estilo e cuidado<br>para quem faz parte da família.</p><div class="social-links"><a href="#" aria-label="Instagram"><img src="Instagram_icon-removebgpreviewmenor.png" alt=""></a><a href="#" aria-label="Facebook"><img src="Facebook_logo__square_-removebg-preview.png" alt=""></a><a href="#" aria-label="WhatsApp"><img src="wpp-removebg-preview.png" alt=""></a></div></div>
+    <div class="footer-column"><h3>Explore</h3><a href="indexmimos.html">Início</a><a href="#lancamentos">Novidades</a><a href="#mais-vendidos">Mais vendidos</a><a href="planospet.html">Planos Pet</a></div>
+    <div class="footer-column"><h3>Atendimento</h3><a href="fale-conoscocerto.html">Fale conosco</a><span>Segunda a sexta</span><span>Atendimento online</span></div>
+    <div class="footer-column"><h3>Informações</h3><span>Loja fictícia</span><span>Projeto acadêmico</span><span>Preços ilustrativos em R$</span></div>
+  </div><div class="footer-bottom"><span>© <span id="current-year">2026</span> Mimo's Pet. Projeto fictício.</span><span>Feito com carinho e muitas patinhas ♡</span></div></footer>
+  <script src="script.js"></script>
 </body>
-
-</html>
-</body>
-
 </html>
